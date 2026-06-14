@@ -67,15 +67,15 @@
     "postcss-preset-env": "6.6.0",
     "postcss-safe-parser": "4.0.1",
     "react-app-polyfill": "^0.2.2",
-    "react-dev-utils": "^8.0.0",
+    "react-dev-utils": "^12.0.1",
     "resolve": "1.10.0",
     "sass-loader": "7.1.0",
-    "semver": "6.0.0",
+    "semver": "6.3.1",
     "style-loader": "0.23.1",
     "terser-webpack-plugin": "1.2.3",
     "url-loader": "1.1.2",
     "webpack": "4.29.6",
-    "webpack-dev-server": "3.2.1",
+    "webpack-dev-server": "5.2.4",
     "webpack-manifest-plugin": "2.0.4",
     "workbox-webpack-plugin": "4.2.0"
   },
@@ -84,7 +84,7 @@
     "react-dom": "^16.8.4"
   },
   "optionalDependencies": {
-    "fsevents": "1.2.7"
+    "fsevents": "2.0.0"
   },
   "browserslist": {
     "production": [
